@@ -12,7 +12,7 @@
     "hono": "^4.9.6"
   },
   "devDependencies": {
-    "wrangler": "^4.34.0"
+    "wrangler": "^4.59.1"
   },
   "keywords": [
     "feature-flags",
